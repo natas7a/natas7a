@@ -1,7 +1,7 @@
 ### hello!
 
 **interests**
-| human-computer interaction | societal impacts of AI | education | tech policy | media and information literacy (MIL) |
+| human-computer interaction | societal impacts of AI | education | AI safety | foresight |
 |---|---|---|---|---|
 
 **languages** 
