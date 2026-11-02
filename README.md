@@ -1,9 +1,7 @@
-### hello!
-
-**interests**
-| human-computer interaction | societal impacts of AI | education | AI safety | foresight |
+**Interests**
+| Human-AI Interaction | Scalable Oversight | Societal Impacts of AI | AI Literacy | Foresight |
 |---|---|---|---|---|
 
-**languages** 
+**Languages** 
 | French | English | Spanish |
 |---|---|---|
