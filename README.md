@@ -1,5 +1,5 @@
 **Interests**
-| Human-AI Interaction | Scalable Oversight | Societal Impacts of AI | AI Literacy | Foresight |
+| Human-AI Interaction | Scalable Oversight | Societal Impacts of AI | Cognitive Science |
 |---|---|---|---|---|
 
 **Languages** 
